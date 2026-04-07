@@ -1,0 +1,38 @@
+# Datos grandes (subir solo los pequeños o versiones de muestra)
+*.zip
+*.gz
+*.tar
+*.xpt
+*.XPT
+*.sas7bdat
+
+# Notebooks con outputs (subir limpios)
+.ipynb_checkpoints/
+**/.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credenciales Kaggle (NUNCA subir)
+kaggle.json
+.kaggle/
+
+# Archivos temporales
+*.tmp
+*.log
